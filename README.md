@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Este repositorio está archivado.** El código, el historial completo y los issues abiertos se han trasladado al monorepo [curroga/el-gorrilla](https://github.com/curroga/el-gorrilla), en la carpeta [`client/`](https://github.com/curroga/el-gorrilla/tree/master/client).
+
 # El Gorrilla — Client
 
 Cliente de El Gorrilla para consultar calles, registrar coches y aparcar. La portada
